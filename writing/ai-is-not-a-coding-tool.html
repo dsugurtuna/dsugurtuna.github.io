@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beyond code: what most people actually need from AI – Ugur Tuna</title>
+  <meta name="description" content="Five-sixths of conversational AI deliverables sit outside code. Why non-coding workflows need deliberate human challenge, data boundaries, and proportionate governance.">
+  <meta name="author" content="Ugur Tuna">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141513" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://dsugurtuna.github.io/writing/ai-is-not-a-coding-tool.html">
+  <link rel="alternate" type="application/rss+xml" title="Ugur Tuna Writing" href="https://dsugurtuna.github.io/writing/feed.xml">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Ugur Tuna">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Beyond code: what most people actually need from AI">
+  <meta property="og:description" content="Five-sixths of conversational AI deliverables sit outside code. Why non-coding workflows need deliberate challenge and proportionate governance.">
+  <meta property="og:url" content="https://dsugurtuna.github.io/writing/ai-is-not-a-coding-tool.html">
+  <meta property="og:image" content="https://dsugurtuna.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ugur Tuna. I build AI systems, and the controls that make them safe to use.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Beyond code: what most people actually need from AI">
+  <meta name="twitter:description" content="Five-sixths of conversational AI work sits outside code—where there is no compiler to catch quiet mistakes.">
+  <meta name="twitter:image" content="https://dsugurtuna.github.io/assets/og.png">
+  <meta property="article:published_time" content="2026-11-22T00:00:00Z">
+  <meta property="article:modified_time" content="2026-11-27T00:00:00Z">
+  <meta property="article:author" content="Ugur Tuna">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Beyond code: what most people actually need from AI",
+    "description": "Five-sixths of conversational AI deliverables sit outside code. Why non-coding workflows need deliberate human challenge, data boundaries, and proportionate governance.",
+    "url": "https://dsugurtuna.github.io/writing/ai-is-not-a-coding-tool.html",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://dsugurtuna.github.io/writing/ai-is-not-a-coding-tool.html"
+    },
+    "image": "https://dsugurtuna.github.io/assets/og.png",
+    "datePublished": "2026-11-22",
+    "dateModified": "2026-11-27",
+    "inLanguage": "en-GB",
+    "author": {
+      "@type": "Person",
+      "name": "Ugur Tuna",
+      "url": "https://dsugurtuna.github.io/",
+      "sameAs": [
+        "https://github.com/dsugurtuna",
+        "https://www.linkedin.com/in/ugurtuna"
+      ]
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Ugur Tuna",
+      "url": "https://dsugurtuna.github.io/"
+    },
+    "isPartOf": {
+      "@type": "Blog",
+      "name": "Essays on AI – Ugur Tuna",
+      "url": "https://dsugurtuna.github.io/writing/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="12"/><path d="M13 18v17a8.5 8.5 0 0 0 17 0V18M36 18h18M45 18v29" fill="none" stroke-width="6"/></svg>
+        Ugur Tuna
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../">Home</a></li>
+          <li><a href="../projects.html">Systems</a></li>
+          <li><a href="./">Writing</a></li>
+          <li><a href="../#contact">Connect</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="wrap essay">
+      <div class="essay-head">
+        <p class="eyebrow"><a href="./">Writing</a></p>
+        <h1>Beyond code: what most people actually need from AI</h1>
+        <p class="dek">Five-sixths of conversational AI outputs sit outside software engineering—in decisions that have no compiler to catch quiet mistakes.</p>
+        <p class="byline">Ugur Tuna · <time datetime="2026-11-22">22 November 2026</time> · 3 minute read</p>
+      </div>
+
+      <div class="prose">
+        <p>Follow product announcements or leaderboards and AI looks built mainly for software engineers. Coding is genuinely productive, and I write software myself. Yet inside most organisations, high-stakes work rarely touches a code editor. Teams spend their days shaping strategy, digesting technical evidence, reviewing contracts, and weighing operational risk in plain English.</p>
+
+        <h2>Why labs spotlight software engineering</h2>
+        <p>As Mark Sullivan noted in <em>Fast Company</em>, three incentives keep AI labs focused on code <a href="#src-1">[1]</a>. First, software budgets buy developer speed immediately. Second, code offers clean training feedback: a script compiles and passes tests, or it fails, whereas a policy memo has no unit test. Third, better coding agents speed up lab research itself. Those are good reasons for labs to benchmark code—not for enterprises to ignore non-coding work.</p>
+
+        <h2>What organisational usage actually shows</h2>
+        <p>Empirical usage records tell a wider story. In Anthropic’s June 2026 <em>Cadences</em> report, code and scripts accounted for only about one-sixth of outputs across conversational Claude and workspace tools <a href="#src-2">[2]</a>. Roughly a third were explanations and guidance, and another third were written deliverables such as reports, memos, and plans. Nearly a quarter of users surveyed (23%) were managers, and 68% said AI helped them learn faster. On ChatGPT, OpenAI’s October 2026 <em>Signals v3.0</em> report tracked 165 work activities across nearly a hundred countries, showing adoption spreading across non-technical roles <a href="#src-4">[4]</a>.</p>
+        <p>Non-coding value comes from structured dialogue, not single prompts. In <em>Cadences</em>, drafting an article took a median of thirteen turns against one prompt in a coding agent, and judgement-heavy roles sustained sessions 1.5 times longer <a href="#src-2">[2]</a>. In Anthropic’s January 2026 <em>Economic Primitives</em> study across 117 countries and 50 U.S. states, answer quality tracked prompt depth at 0.93 correlation. Multi-turn iteration stretched reliable task scope from 3.5 hours to roughly 19 hours <a href="#src-3">[3]</a>.</p>
+
+        <h2>Why non-coding workflows are harder to govern</h2>
+        <p>Software teams have compilers, linters, type checks, and CI suites between a draft and production. Policy, legal, finance, and operational teams do not. When staff paste unredacted contracts or personal records into chat without structure, three governance gaps open immediately:</p>
+        <ul>
+          <li><strong>Unscreened data flows:</strong> confidential or personal data enters tools without zero-data-retention guarantees or DPIA screening.</li>
+          <li><strong>Blurred decision authority:</strong> an exploratory draft acts as decision support without a named owner, independent assurer, or challenge route.</li>
+          <li><strong>Unchecked fluency:</strong> confident prose omits an exception or misreads a clause because no automated test catches prose errors.</li>
+        </ul>
+
+        <h2>Proportionate governance in plain records</h2>
+        <p>Governing non-coding AI well means applying software discipline without burying light use cases under thirty-page forms. In <a href="https://github.com/dsugurtuna/ai-assurance-kit">ai-assurance-kit</a>, each use case sits in a schema-validated YAML record (abridged excerpt below) stating what data it touches, whether it drafts or supports decisions, and who owns vs assures it:</p>
+
+        <pre><code>id: contract-policy-first-pass-review
+title: "Contract &amp; policy first-pass review"
+status: in_test
+accountability:
+  business_owner: { role: "Legal Operations Lead" }
+  assurer: { role: "Information Governance Lead" }
+data:
+  personal_data: false       # synthetic/redacted docs only
+actions:
+  mode: drafts               # never writes or sends
+reliance:
+  decision_role: decision_support
+controls:
+  - { id: C1, status: in_place, description: "Human verification before reliance" }
+  - { id: C2, status: in_place, description: "Zero-training retention boundary" }</code></pre>
+
+        <p>Keep coding assistants moving fast. Give non-coding workflows—where five-sixths of everyday knowledge work already sits—the same clear boundaries, human challenge, and verifiable assurance records.</p>
+      </div>
+
+      <div class="essay-foot">
+        <section class="sources" aria-labelledby="sources-title">
+          <h2 id="sources-title">Sources</h2>
+          <ol>
+            <li id="src-1">Mark Sullivan, <a href="https://www.fastcompany.com/91557426/why-ai-labs-are-betting-big-on-ai-coding">Why AI Labs Are Betting Big on AI Coding</a>, <em>Fast Company</em>, 11 June 2026.</li>
+            <li id="src-2">Maxim Massenkoff, Eva Lyubich, Szymon Sacher, Zoe Hitzig, Shaoyi Zhang, Ryan Heller, and Peter McCrory, <a href="https://www.anthropic.com/research/economic-index-june-2026-report">Anthropic Economic Index report: Cadences</a>, Anthropic, 26 June 2026.</li>
+            <li id="src-3">Ruth Appel, Maxim Massenkoff, Peter McCrory et al., <em>The Anthropic Economic Index report: Economic Primitives</em>, Anthropic, 15 January 2026 (<a href="https://huggingface.co/datasets/Anthropic/EconomicIndex">dataset &amp; appendix</a>).</li>
+            <li id="src-4">Aaron Chatterji, Thomas Cunningham, David J. Deming, Zoe Hitzig et al., <a href="https://openai.com/index/chatgpt-expanding-world-of-work/">OpenAI Signals v3.0: ChatGPT’s Expanding World of Work</a>, OpenAI Economic Research, 26 October 2026.</li>
+          </ol>
+          <p>Views are my own. The reports above are cited behind specific figures.</p>
+        </section>
+
+        <section class="related" aria-labelledby="related-title">
+          <h2 id="related-title">Related project &amp; systems</h2>
+          <p><strong>ai-assurance-kit</strong> turns non-coding and operational AI use cases into versioned YAML assurance records with 26 explainable reviewer checks, proportionality triggers, and change-diff gates informed by UK Government AI Playbook, GOV.UK ATRS, ICO DPIA, and NIST AI RMF templates. Explore all <a href="../projects.html#core-systems">open-source reference systems</a>.</p>
+          <p class="repo-link"><a href="https://github.com/dsugurtuna/ai-assurance-kit">ai-assurance-kit on GitHub</a></p>
+        </section>
+
+        <nav class="essay-nav" aria-label="Essay navigation">
+          <ul class="footer-links">
+            <li><a href="a-partner-not-a-button.html">Previous: A partner, not a button</a></li>
+            <li><a href="./">All essays</a></li>
+            <li><a href="cheap-models-are-expensive.html">Next: Token price is a trap</a></li>
+          </ul>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="disclaimer">Personal portfolio and open-source reference work. Views are my own.</p>
+      <ul class="footer-links">
+        <li><a href="https://www.linkedin.com/in/ugurtuna">LinkedIn</a></li>
+        <li><a href="https://github.com/dsugurtuna">GitHub</a></li>
+        <li><a href="https://github.com/dsugurtuna/dsugurtuna.github.io">Source for this site</a></li>
+        <li><a href="/writing/feed.xml">RSS feed</a></li>
+      </ul>
+      <p>© 2026 Ugur Tuna. Code under the MIT licence. Words all rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

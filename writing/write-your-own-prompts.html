@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why you should write your own prompts – Ugur Tuna</title>
+  <meta name="description" content="Borrowed prompt libraries obscure assumptions and break regression discipline. Why writing your own specifications—and co-evolving fixed test cases—keeps humans in control.">
+  <meta name="author" content="Ugur Tuna">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141513" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://dsugurtuna.github.io/writing/write-your-own-prompts.html">
+  <link rel="alternate" type="application/rss+xml" title="Ugur Tuna Writing" href="https://dsugurtuna.github.io/writing/feed.xml">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Ugur Tuna">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Why you should write your own prompts">
+  <meta property="og:description" content="Borrowed prompt libraries obscure assumptions and break regression discipline. Why writing your own specifications—and co-evolving fixed test cases—keeps humans in control.">
+  <meta property="og:url" content="https://dsugurtuna.github.io/writing/write-your-own-prompts.html">
+  <meta property="og:image" content="https://dsugurtuna.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ugur Tuna. I build AI systems, and the controls that make them safe to use.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Why you should write your own prompts">
+  <meta name="twitter:description" content="Borrowed prompt libraries obscure assumptions and break regression discipline.">
+  <meta name="twitter:image" content="https://dsugurtuna.github.io/assets/og.png">
+  <meta property="article:published_time" content="2026-11-22T00:00:00Z">
+  <meta property="article:modified_time" content="2026-11-27T00:00:00Z">
+  <meta property="article:author" content="Ugur Tuna">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Why you should write your own prompts",
+    "description": "Borrowed prompt libraries obscure assumptions and break regression discipline. Why writing your own specifications—and co-evolving fixed test cases—keeps humans in control.",
+    "url": "https://dsugurtuna.github.io/writing/write-your-own-prompts.html",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://dsugurtuna.github.io/writing/write-your-own-prompts.html"
+    },
+    "image": "https://dsugurtuna.github.io/assets/og.png",
+    "datePublished": "2026-11-22",
+    "dateModified": "2026-11-27",
+    "inLanguage": "en-GB",
+    "author": {
+      "@type": "Person",
+      "name": "Ugur Tuna",
+      "url": "https://dsugurtuna.github.io/",
+      "sameAs": [
+        "https://github.com/dsugurtuna",
+        "https://www.linkedin.com/in/ugurtuna"
+      ]
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Ugur Tuna",
+      "url": "https://dsugurtuna.github.io/"
+    },
+    "isPartOf": {
+      "@type": "Blog",
+      "name": "Essays on AI – Ugur Tuna",
+      "url": "https://dsugurtuna.github.io/writing/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="12"/><path d="M13 18v17a8.5 8.5 0 0 0 17 0V18M36 18h18M45 18v29" fill="none" stroke-width="6"/></svg>
+        Ugur Tuna
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../">Home</a></li>
+          <li><a href="../projects.html">Systems</a></li>
+          <li><a href="./">Writing</a></li>
+          <li><a href="../#contact">Connect</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="wrap essay">
+      <div class="essay-head">
+        <p class="eyebrow"><a href="./">Writing</a></p>
+        <h1>Why you should write your own prompts</h1>
+        <p class="dek">Borrowed prompt libraries hide the assumptions inside an output. Writing your own specification—and co-evolving test cases beside it—keeps you in control of the work.</p>
+        <p class="byline">Ugur Tuna · <time datetime="2026-11-22">22 November 2026</time> · 3 minute read</p>
+      </div>
+
+      <div class="prose">
+        <p>A whole cottage industry sells giant prompt libraries and automated prompt generators. Both save a minute of typing. In practice, both create the same operational blind spot.</p>
+        <p>Paste someone else’s three-hundred-word prompt and tidy text arrives in seconds. The trouble starts when a colleague asks why one paragraph made an odd leap or skipped a caveat. Because you did not write the instructions, you do not know what they told the model to stretch or omit. You have become a bystander in your own work.</p>
+
+        <h2>Writing the specification forces intent</h2>
+        <p>Drafting your own instructions forces three clear choices upfront: what sources the model may use, what constraints it must obey, and what counts as a failure. Skipping that step dulls judgement even on familiar material. In June 2026, writing researcher Patricia Taylor fed ChatGPT her own detailed outline and prior scripts <a href="#src-1">[1]</a>. Seeing smooth prose that felt “close enough” made it harder, not easier, to hear what she actually wanted to say.</p>
+        <p>At CHIWORK ’26, Kasia Głowicka documented a similar shift <a href="#src-2">[2]</a>. Practitioners relying on canned templates produced neat artefacts yet struggled to explain why one choice beat another. Rescuing borrowed prose takes longer than writing two plain, testable lines yourself.</p>
+
+        <h2>Blind “improve this” loops break code and reasoning</h2>
+        <p>Handing iteration back to the model without fresh human criteria fails just as badly. In an EMNLP 2026 study, Shashidhar Reddy Javaji, Bhavul Gauri, and Zining Zhu tested seven models over twelve self-refinement turns with no new external checks <a href="#src-3">[3]</a>.</p>
+        <p>On Python coding tasks, unit-test pass rates fell from 40.7% on turn one to 2.5% by turn twelve. Claude Sonnet 4 dropped from 74.4% to 2.0%, while code length grew nearly tenfold. When asked to make ideas “more novel”, models multiplied buzzwords twenty-five times over while practical feasibility collapsed <a href="#src-3">[3]</a>. Without human failure criteria, repetition simply drifts.</p>
+
+        <h2>Co-evolve the prompt and the test set</h2>
+        <p>Good prompting does not stop in a chat window. In CHI ’26 work on <em>Data-Prompt Co-Evolution</em>, Minjae Lee and Minsuk Kahng showed why prompts and test sets have to grow together <a href="#src-4">[4]</a>. Each time you spot an edge-case failure—a dropped null result, a mangled unit, an invented citation—you fix the instruction <em>and</em> promote that input into a fixed test suite.</p>
+        <p>For engineering teams, prompts belong in version control beside schemas and refusal rules. In <a href="https://github.com/dsugurtuna/evidence-synthesis-eval">evidence-synthesis-eval</a>, each rubric file stamps its version and SHA-256 hash into every score record so edits stay traceable:</p>
+
+        <pre><code>prompts/claim_support.v1.md  # SHA-256 hashed in every report
+  1. Read ONLY the claim sentence and cited S1..Sn text.
+  2. Ignore outside world knowledge when grading traceability.
+  3. Output strict JSON: verdict, quoted_evidence, rationale.
+  4. Never guess on unparseable output: log as judge failure.</code></pre>
+
+        <h2>Four habits that keep you in charge</h2>
+        <ol>
+          <li><strong>Draft from scratch:</strong> state scope, permitted sources, output schema, and what the model must refuse to guess.</li>
+          <li><strong>Isolate every edit:</strong> change one rule at a time so you see what shifted the output.</li>
+          <li><strong>Never ask to “make it better”:</strong> name the exact defect and supply the counter-example.</li>
+          <li><strong>Version prompts beside tests:</strong> promote every surprise failure into a permanent regression check <a href="#src-4">[4]</a>.</li>
+        </ol>
+        <p>Reading examples on day one is fine. Keeping your own hands on the specification—and on the tests that verify it—is what makes AI output defensible.</p>
+      </div>
+
+      <div class="essay-foot">
+        <section class="sources" aria-labelledby="sources-title">
+          <h2 id="sources-title">Sources</h2>
+          <ol>
+            <li id="src-1">Patricia Taylor, <a href="https://www.insidehighered.com/opinion/views/2026/06/05/writing-cognitive-offloading-and-generative-ai-opinion">Writing, Cognitive Offloading and Generative AI</a>, <em>Inside Higher Ed</em>, 5 June 2026.</li>
+            <li id="src-2">Kasia Głowicka, <em>The Space In-Between: Creative Skill and Cognitive Transitions in the Age of Prompt-Based AI</em>, CHIWORK ’26 Workshop (<a href="https://agency-and-skill.github.io/">workshop repository</a>).</li>
+            <li id="src-3">Shashidhar Reddy Javaji, Bhavul Gauri, and Zining Zhu, <em>Another Turn, Better Output? A Turn-Wise Analysis of Iterative LLM Prompting</em>, Proceedings of EMNLP 2026, pp. 53085–53110.</li>
+            <li id="src-4">Minjae Lee and Minsuk Kahng, <a href="https://arxiv.org/abs/2510.12728">Data-Prompt Co-Evolution: Growing Test Sets to Refine LLM Behavior</a>, Proceedings of CHI ’26 (arXiv:2510.12728).</li>
+          </ol>
+          <p>Views are my own. The papers above are cited behind specific findings.</p>
+        </section>
+
+        <section class="related" aria-labelledby="related-title">
+          <h2 id="related-title">Related reading &amp; systems</h2>
+          <p>See <a href="usage-is-not-quality.html">Usage is not quality</a> and <strong>evidence-synthesis-eval</strong>, which versions evaluation prompts by hash and tests prompt edits against fixed cases for faithfulness, coverage, misstatements, and human checking time. Explore all <a href="../projects.html#core-systems">open-source reference systems</a>.</p>
+          <p class="repo-link"><a href="https://github.com/dsugurtuna/evidence-synthesis-eval">evidence-synthesis-eval on GitHub</a></p>
+        </section>
+
+        <nav class="essay-nav" aria-label="Essay navigation">
+          <ul class="footer-links">
+            <li><a href="a-second-model-is-a-critic.html">Previous: A second model is a critic</a></li>
+            <li><a href="./">All essays</a></li>
+            <li><a href="a-partner-not-a-button.html">Next: A partner, not a button</a></li>
+          </ul>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="disclaimer">Personal portfolio and open-source reference work. Views are my own.</p>
+      <ul class="footer-links">
+        <li><a href="https://www.linkedin.com/in/ugurtuna">LinkedIn</a></li>
+        <li><a href="https://github.com/dsugurtuna">GitHub</a></li>
+        <li><a href="https://github.com/dsugurtuna/dsugurtuna.github.io">Source for this site</a></li>
+        <li><a href="/writing/feed.xml">RSS feed</a></li>
+      </ul>
+      <p>© 2026 Ugur Tuna. Code under the MIT licence. Words all rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
