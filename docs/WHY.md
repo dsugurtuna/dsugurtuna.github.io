@@ -1,12 +1,12 @@
 # Why it's built this way
 
-A personal engineering site has two jobs: state clearly who I am and what I deliver, and point to evidence a reviewer can inspect. It should load immediately, remain accessible on any viewport, and stay cheap to keep accurate.
+This notebook has two jobs: share what I have learned in plain words, and point to free tools anyone can inspect and reuse. It should load immediately, remain accessible on any viewport, and stay cheap to keep accurate.
 
 ## Design choices
 
 **Why plain HTML with no build step?** Because the site is a compact set of stable pages. A static site generator adds toolchain maintenance without helping readers. GitHub Pages serves static files directly, so what lives in the repository is exactly what browsers receive.
 
-**Why no client-side JavaScript?** Navigation, responsive layout, light and dark colour schemes, and inline architecture diagrams work purely in HTML and CSS. No interactive scripts means zero script execution surface, zero bundle cost, and instant first paint. (Structured Schema.org metadata uses standard non-executable `<script type="application/ld+json">` blocks.)
+**Why no client-side JavaScript?** Navigation, responsive layout, and light and dark colour schemes work purely in HTML and CSS. No interactive scripts means zero script execution surface, zero bundle cost, and instant first paint. (Structured Schema.org metadata uses standard non-executable `<script type="application/ld+json">` blocks.)
 
 **Why no analytics or trackers?** Readers should not be tracked across essays. A raw visit count measures clicks, not accuracy or usefulness.
 

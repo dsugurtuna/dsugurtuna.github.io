@@ -79,9 +79,9 @@
       <nav class="site-nav" aria-label="Main">
         <ul>
           <li><a href="../">Home</a></li>
-          <li><a href="../projects.html">Systems</a></li>
-          <li><a href="./">Writing</a></li>
-          <li><a href="../#contact">Connect</a></li>
+          <li><a href="./" aria-current="page">Writing</a></li>
+          <li><a href="../projects.html">Tools</a></li>
+          <li><a href="https://ugurtuna.com/">About me</a></li>
         </ul>
       </nav>
     </div>
@@ -220,8 +220,8 @@ tools:
         </section>
 
         <section class="related" aria-labelledby="related-title">
-          <h2 id="related-title">Related project &amp; systems</h2>
-          <p><strong>agent-guardrails</strong> puts these controls between an agent and its tools: deny-by-default allow/draft/approve/block policies, recipient allow-lists, SQLite <code>BEGIN IMMEDIATE</code> budgets, execution-time TOCTOU re-validation, idempotency, SHA-256 hash-chained audit logs, and a fail-closed kill switch. See all <a href="../projects.html#core-systems">open-source reference systems</a>.</p>
+          <h2 id="related-title">Try it yourself</h2>
+          <p>My free tool <strong>agent-guardrails</strong> sits between an agent and its tools. Nothing runs unless a rule allows it. It limits who can receive messages and how much an agent may do, checks each action again right before it runs, refuses to do the same thing twice, keeps a log that shows any tampering, and has a stop button that fails safe. Browse <a href="../projects.html#core-systems">all my free tools</a>.</p>
           <p class="repo-link"><a href="https://github.com/dsugurtuna/agent-guardrails">agent-guardrails on GitHub</a></p>
         </section>
 
@@ -238,8 +238,9 @@ tools:
 
   <footer class="site-footer">
     <div class="wrap">
-      <p class="disclaimer">Personal portfolio and open-source reference work. Views are my own.</p>
+      <p class="disclaimer">My personal notebook. Views are my own.</p>
       <ul class="footer-links">
+        <li><a href="https://ugurtuna.com/">About me</a></li>
         <li><a href="https://www.linkedin.com/in/ugurtuna">LinkedIn</a></li>
         <li><a href="https://github.com/dsugurtuna">GitHub</a></li>
         <li><a href="https://github.com/dsugurtuna/dsugurtuna.github.io">Source for this site</a></li>

@@ -1,6 +1,6 @@
 # dsugurtuna.github.io
 
-Source for Ugur Tuna's engineering portfolio and writing site: [dsugurtuna.github.io](https://dsugurtuna.github.io).
+Source for Ugur Tuna's notebook: short, plain essays and free tools for using AI well, at [dsugurtuna.github.io](https://dsugurtuna.github.io). The personal site is [ugurtuna.com](https://ugurtuna.com).
 
 Plain HTML and one stylesheet. No build step, no client-side JavaScript framework, no trackers, no web fonts, and no third-party CDNs. GitHub Pages serves the files directly from `main`.
 
@@ -8,9 +8,8 @@ Plain HTML and one stylesheet. No build step, no client-side JavaScript framewor
 
 ```text
 .
-├── index.html                  Home: dual-track positioning, track record,
-│                               focus areas, career arc, selected systems, writing, connect
-├── projects.html               Systems & reference architectures showcase (7 public repos)
+├── index.html                  Home: essays, free tools, merged fixes, how I work, say hello
+├── projects.html               Free tools: what each one does, and what is real or pretend
 ├── writing/
 │   ├── index.html              Essay index
 │   ├── feed.xml                RSS feed
@@ -71,10 +70,10 @@ This is a GitHub Pages user site deployed from the `main` branch root at `https:
 ## Licence
 
 - **Code** (HTML structure, CSS, and scripts): MIT. See [LICENSE](LICENSE).
-- **Content** (essays and portfolio text): © 2026 Ugur Tuna. All rights reserved.
+- **Content** (essays and page text): © 2026 Ugur Tuna. All rights reserved.
 
 References to public guidance in the essays and reference kits are personal interpretations: unofficial and not government guidance.
 
 ---
 
-<sub>Personal portfolio and open-source reference work. Views are my own.</sub>
+<sub>My personal notebook. Views are my own.</sub>

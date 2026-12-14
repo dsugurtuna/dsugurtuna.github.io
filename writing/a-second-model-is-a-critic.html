@@ -79,9 +79,9 @@
       <nav class="site-nav" aria-label="Main">
         <ul>
           <li><a href="../">Home</a></li>
-          <li><a href="../projects.html">Systems</a></li>
-          <li><a href="./">Writing</a></li>
-          <li><a href="../#contact">Connect</a></li>
+          <li><a href="./" aria-current="page">Writing</a></li>
+          <li><a href="../projects.html">Tools</a></li>
+          <li><a href="https://ugurtuna.com/">About me</a></li>
         </ul>
       </nav>
     </div>
@@ -146,10 +146,10 @@
           </tbody>
         </table>
 
-        <p>Three safeguards matter when grading traceability. First, bind the grader to a different model family from the writer (<code>--model-role grader=...</code>) and emit a warning whenever they share a provider. Second, restrict the claim grader to <em>only</em> the cited passage (<code>S1</code>): a statement that is true in pretraining memory but absent from <code>S1</code> fails traceability. Third, measure judge-human agreement on blinded items using Cohen’s kappa (κ) and inspect the full confusion matrix—so you distinguish harmless boundary noise (<code>partial</code> vs <code>unsupported</code>) from severe failures where a judge marks a <code>contradicted</code> claim as <code>supported</code>.</p>
+        <p>Three safeguards matter when grading traceability. First, bind the grader to a different model family from the writer (<code>--model-role grader=...</code>) and emit a warning whenever they share a provider. Second, restrict the claim grader to <em>only</em> the cited passage (<code>S1</code>): a statement that is true in pretraining memory but absent from <code>S1</code> fails traceability. Third, measure judge-human agreement on blinded items using Cohen’s kappa (κ) and inspect the full confusion matrix, so you can distinguish harmless boundary noise (<code>partial</code> vs <code>unsupported</code>) from severe failures where a judge marks a <code>contradicted</code> claim as <code>supported</code>.</p>
 
         <h2>Verify against the sources and keep a person in charge</h2>
-        <p>Verification means tracing each claim to evidence, using plain code for citations, exact quotations, and numbers—checks that are cheap, repeatable, and immune to fluent prose. Principle 4 of the AI Playbook for the UK Government asks for “meaningful human control at the right stages” <a href="#src-3">[3]</a>. Show reviewers which claims matched sources, which were flagged, where independent runs diverged, and what remains unverified—never a green tick meaning “a second model said it was fine”.</p>
+        <p>Verification means tracing each claim to evidence, using plain code for citations, exact quotations, and numbers. These checks are cheap, repeatable, and immune to fluent prose. Principle 4 of the AI Playbook for the UK Government asks for “meaningful human control at the right stages” <a href="#src-3">[3]</a>. Show reviewers which claims matched sources, which were flagged, where independent runs diverged, and what remains unverified. Never show a green tick meaning “a second model said it was fine”.</p>
 
         <h2>A practical pattern</h2>
         <ol>
@@ -175,8 +175,8 @@
         </section>
 
         <section class="related" aria-labelledby="related-title">
-          <h2 id="related-title">Related project &amp; systems</h2>
-          <p><strong>evidence-synthesis-eval</strong> tests this on AI-written evidence summaries: deterministic citation checks, source-isolated claim grading, cross-family model roles, blinded review packs, Cohen’s κ agreement matrices, and item-clustered bootstrap intervals. See all <a href="../projects.html#core-systems">open-source reference systems</a>.</p>
+          <h2 id="related-title">Try it yourself</h2>
+          <p>My free tool <strong>evidence-synthesis-eval</strong> tests this on AI-written research summaries. It checks citations with plain code, grades each claim against its own source, and compares the automatic marks with people marking blind. Browse <a href="../projects.html#core-systems">all my free tools</a>.</p>
           <p class="repo-link"><a href="https://github.com/dsugurtuna/evidence-synthesis-eval">evidence-synthesis-eval on GitHub</a></p>
         </section>
 
@@ -193,8 +193,9 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <p class="disclaimer">Personal portfolio and open-source reference work. Views are my own.</p>
+      <p class="disclaimer">My personal notebook. Views are my own.</p>
       <ul class="footer-links">
+        <li><a href="https://ugurtuna.com/">About me</a></li>
         <li><a href="https://www.linkedin.com/in/ugurtuna">LinkedIn</a></li>
         <li><a href="https://github.com/dsugurtuna">GitHub</a></li>
         <li><a href="https://github.com/dsugurtuna/dsugurtuna.github.io">Source for this site</a></li>

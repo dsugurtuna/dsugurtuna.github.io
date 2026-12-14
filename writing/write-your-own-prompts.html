@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Why you should write your own prompts – Ugur Tuna</title>
-  <meta name="description" content="Borrowed prompt libraries obscure assumptions and break regression discipline. Why writing your own specifications—and co-evolving fixed test cases—keeps humans in control.">
+  <meta name="description" content="Borrowed prompt libraries obscure assumptions and break regression discipline. Why writing your own specifications, with fixed test cases that grow beside them, keeps humans in control.">
   <meta name="author" content="Ugur Tuna">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
@@ -17,7 +17,7 @@
   <meta property="og:site_name" content="Ugur Tuna">
   <meta property="og:locale" content="en_GB">
   <meta property="og:title" content="Why you should write your own prompts">
-  <meta property="og:description" content="Borrowed prompt libraries obscure assumptions and break regression discipline. Why writing your own specifications—and co-evolving fixed test cases—keeps humans in control.">
+  <meta property="og:description" content="Borrowed prompt libraries obscure assumptions and break regression discipline. Why writing your own specifications, with fixed test cases that grow beside them, keeps humans in control.">
   <meta property="og:url" content="https://dsugurtuna.github.io/writing/write-your-own-prompts.html">
   <meta property="og:image" content="https://dsugurtuna.github.io/assets/og.png">
   <meta property="og:image:width" content="1200">
@@ -35,7 +35,7 @@
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     "headline": "Why you should write your own prompts",
-    "description": "Borrowed prompt libraries obscure assumptions and break regression discipline. Why writing your own specifications—and co-evolving fixed test cases—keeps humans in control.",
+    "description": "Borrowed prompt libraries obscure assumptions and break regression discipline. Why writing your own specifications, with fixed test cases that grow beside them, keeps humans in control.",
     "url": "https://dsugurtuna.github.io/writing/write-your-own-prompts.html",
     "mainEntityOfPage": {
       "@type": "WebPage",
@@ -79,9 +79,9 @@
       <nav class="site-nav" aria-label="Main">
         <ul>
           <li><a href="../">Home</a></li>
-          <li><a href="../projects.html">Systems</a></li>
-          <li><a href="./">Writing</a></li>
-          <li><a href="../#contact">Connect</a></li>
+          <li><a href="./" aria-current="page">Writing</a></li>
+          <li><a href="../projects.html">Tools</a></li>
+          <li><a href="https://ugurtuna.com/">About me</a></li>
         </ul>
       </nav>
     </div>
@@ -92,7 +92,7 @@
       <div class="essay-head">
         <p class="eyebrow"><a href="./">Writing</a></p>
         <h1>Why you should write your own prompts</h1>
-        <p class="dek">Borrowed prompt libraries hide the assumptions inside an output. Writing your own specification—and co-evolving test cases beside it—keeps you in control of the work.</p>
+        <p class="dek">Borrowed prompt libraries hide the assumptions inside an output. Writing your own specification, with test cases that grow beside it, keeps you in control of the work.</p>
         <p class="byline">Ugur Tuna · <time datetime="2026-11-22">22 November 2026</time> · 3 minute read</p>
       </div>
 
@@ -109,7 +109,7 @@
         <p>On Python coding tasks, unit-test pass rates fell from 40.7% on turn one to 2.5% by turn twelve. Claude Sonnet 4 dropped from 74.4% to 2.0%, while code length grew nearly tenfold. When asked to make ideas “more novel”, models multiplied buzzwords twenty-five times over while practical feasibility collapsed <a href="#src-3">[3]</a>. Without human failure criteria, repetition simply drifts.</p>
 
         <h2>Co-evolve the prompt and the test set</h2>
-        <p>Good prompting does not stop in a chat window. In CHI ’26 work on <em>Data-Prompt Co-Evolution</em>, Minjae Lee and Minsuk Kahng showed why prompts and test sets have to grow together <a href="#src-4">[4]</a>. Each time you spot an edge-case failure—a dropped null result, a mangled unit, an invented citation—you fix the instruction <em>and</em> promote that input into a fixed test suite.</p>
+        <p>Good prompting does not stop in a chat window. In CHI ’26 work on <em>Data-Prompt Co-Evolution</em>, Minjae Lee and Minsuk Kahng showed why prompts and test sets have to grow together <a href="#src-4">[4]</a>. Each time you spot an edge-case failure, such as a dropped null result, a mangled unit or an invented citation, you fix the instruction <em>and</em> promote that input into a fixed test suite.</p>
         <p>For engineering teams, prompts belong in version control beside schemas and refusal rules. In <a href="https://github.com/dsugurtuna/evidence-synthesis-eval">evidence-synthesis-eval</a>, each rubric file stamps its version and SHA-256 hash into every score record so edits stay traceable:</p>
 
         <pre><code>prompts/claim_support.v1.md  # SHA-256 hashed in every report
@@ -125,7 +125,7 @@
           <li><strong>Never ask to “make it better”:</strong> name the exact defect and supply the counter-example.</li>
           <li><strong>Version prompts beside tests:</strong> promote every surprise failure into a permanent regression check <a href="#src-4">[4]</a>.</li>
         </ol>
-        <p>Reading examples on day one is fine. Keeping your own hands on the specification—and on the tests that verify it—is what makes AI output defensible.</p>
+        <p>Reading examples on day one is fine. Keeping your own hands on the specification, and on the tests that verify it, is what makes AI output defensible.</p>
       </div>
 
       <div class="essay-foot">
@@ -141,8 +141,8 @@
         </section>
 
         <section class="related" aria-labelledby="related-title">
-          <h2 id="related-title">Related reading &amp; systems</h2>
-          <p>See <a href="usage-is-not-quality.html">Usage is not quality</a> and <strong>evidence-synthesis-eval</strong>, which versions evaluation prompts by hash and tests prompt edits against fixed cases for faithfulness, coverage, misstatements, and human checking time. Explore all <a href="../projects.html#core-systems">open-source reference systems</a>.</p>
+          <h2 id="related-title">Try it yourself</h2>
+          <p>My free tool <strong>evidence-synthesis-eval</strong> keeps a fingerprint of every prompt and tests each edit against fixed cases, so you can see whether a change made things better or worse. See also <a href="usage-is-not-quality.html">Usage is not quality</a>, or browse <a href="../projects.html#core-systems">all my free tools</a>.</p>
           <p class="repo-link"><a href="https://github.com/dsugurtuna/evidence-synthesis-eval">evidence-synthesis-eval on GitHub</a></p>
         </section>
 
@@ -159,8 +159,9 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <p class="disclaimer">Personal portfolio and open-source reference work. Views are my own.</p>
+      <p class="disclaimer">My personal notebook. Views are my own.</p>
       <ul class="footer-links">
+        <li><a href="https://ugurtuna.com/">About me</a></li>
         <li><a href="https://www.linkedin.com/in/ugurtuna">LinkedIn</a></li>
         <li><a href="https://github.com/dsugurtuna">GitHub</a></li>
         <li><a href="https://github.com/dsugurtuna/dsugurtuna.github.io">Source for this site</a></li>

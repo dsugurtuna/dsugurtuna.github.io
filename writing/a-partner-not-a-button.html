@@ -79,9 +79,9 @@
       <nav class="site-nav" aria-label="Main">
         <ul>
           <li><a href="../">Home</a></li>
-          <li><a href="../projects.html">Systems</a></li>
-          <li><a href="./">Writing</a></li>
-          <li><a href="../#contact">Connect</a></li>
+          <li><a href="./" aria-current="page">Writing</a></li>
+          <li><a href="../projects.html">Tools</a></li>
+          <li><a href="https://ugurtuna.com/">About me</a></li>
         </ul>
       </nav>
     </div>
@@ -98,18 +98,18 @@
 
       <div class="prose">
         <p>Watch what happens when someone hands a complex task to an unguided agent loop. Every minute or two, a small box pops up asking for permission to continue. Because the human has not worked through the underlying sources, they hold little context in mind. They skim a three-line summary, click Approve, wait forty seconds, and click Approve again.</p>
-        <p>That is not leadership, and it is barely supervision. The agent sets the pace, picks the path, and frames the options. Meanwhile, the person stamps boxes they no longer follow. As Margaret Mitchell, Avijit Ghosh, and Samir Passi warn in <em>AI Agents Push Humans Out of the Loop</em>, endless permission gates breed approval fatigue—leaving reviewers holding accountability for plausible mistakes they waved through <a href="#src-1">[1]</a>.</p>
+        <p>That is not leadership, and it is barely supervision. The agent sets the pace, picks the path, and frames the options. Meanwhile, the person stamps boxes they no longer follow. As Margaret Mitchell, Avijit Ghosh, and Samir Passi warn in <em>AI Agents Push Humans Out of the Loop</em>, endless permission gates breed approval fatigue, leaving reviewers holding accountability for plausible mistakes they waved through <a href="#src-1">[1]</a>.</p>
 
-        <h2>Why easy feels fast—even when it is slower</h2>
+        <h2>Why easy feels fast, even when it is slower</h2>
         <p>One-click automation stays popular because human intuition confuses <em>lower mental strain</em> with <em>faster completion</em>.</p>
-        <p>In May 2026, Sunny Yu and colleagues studied 1,237 adults across twenty-four tasks, tracking both clock time and perceived effort <a href="#src-2">[2]</a>. Participants expected AI to save over a minute per task. In reality, AI was faster on only three tasks—and nearly two minutes slower on logic—yet felt easier on fifteen. Regular users fell for this speedup illusion just as badly as beginners.</p>
+        <p>In May 2026, Sunny Yu and colleagues studied 1,237 adults across twenty-four tasks, tracking both clock time and perceived effort <a href="#src-2">[2]</a>. Participants expected AI to save over a minute per task. In reality, AI was faster on only three tasks, and nearly two minutes slower on logic. Yet it felt easier on fifteen. Regular users fell for this speedup illusion just as badly as beginners.</p>
         <p>Skipping the thinking step also erodes persistence. Across three trials with 1,222 adults at COLM 2026, Grace Liu, Brian Christian, and colleagues gave users an AI sidebar for ten to fifteen minutes before switching it off <a href="#src-3">[3]</a>. Among those who took finished answers, unaided question skipping jumped eightfold (8% vs 1%), and accuracy fell from 89% to 76%. By contrast, the 27% who asked only for hints and clarifications kept accuracy intact (76% vs 77% unassisted) with just a 5% quit rate.</p>
 
         <h2>Experienced users iterate more, not less</h2>
         <p>A common assumption says beginners chat back and forth while experienced operators automate in one command. Usage records show the opposite. Analysing two million chats in its March 2026 <em>Learning curves</em> report, Anthropic found that 6-month users issued one-shot commands nearly nine points less often than newcomers (29.4% vs 38.1%) <a href="#src-4">[4]</a>. Experienced users iterated more, asked diagnostic questions, and succeeded roughly four points more often.</p>
 
         <h2>Designing the human-in-the-loop boundary properly</h2>
-        <p>None of this argues against agent automation. Mechanical plumbing—format conversion, schema checks, clean transfers—belongs in deterministic code with no pop-ups. The failure mode is putting a generic “Approve?” box in front of high-context, judgement-heavy actions.</p>
+        <p>None of this argues against agent automation. Mechanical plumbing, such as format conversion, schema checks and clean transfers, belongs in deterministic code with no pop-ups. The failure mode is putting a generic “Approve?” box in front of high-context, judgement-heavy actions.</p>
         <p>Sound agent architectures separate workflow modes by reversibility and reviewer context:</p>
 
         <table>
@@ -139,8 +139,8 @@
           </tbody>
         </table>
 
-        <p>In <a href="https://github.com/dsugurtuna/agent-guardrails">agent-guardrails</a>, two design choices turn oversight from rubber-stamping into genuine control. First, use <code>draft</code> mode whenever a human should own the final wording: a draft gives a tired reviewer nothing to wave through. Second, when an action needs <code>approve</code> mode, cap pending items (<code>max_pending</code>) and inspect actual recipients and raw arguments (<code>queue show</code>)—never an agent summary—before an execution-time digest check runs the tool.</p>
-        <p>Automate plumbing completely. Keep judgement—both in dialogue and in system architecture—squarely in human hands.</p>
+        <p>In <a href="https://github.com/dsugurtuna/agent-guardrails">agent-guardrails</a>, two design choices turn oversight from rubber-stamping into genuine control. First, use <code>draft</code> mode whenever a human should own the final wording: a draft gives a tired reviewer nothing to wave through. Second, when an action needs <code>approve</code> mode, cap pending items (<code>max_pending</code>) and inspect actual recipients and raw arguments (<code>queue show</code>), never an agent summary, before an execution-time digest check runs the tool.</p>
+        <p>Automate plumbing completely. Keep judgement squarely in human hands, both in dialogue and in system architecture.</p>
       </div>
 
       <div class="essay-foot">
@@ -156,8 +156,8 @@
         </section>
 
         <section class="related" aria-labelledby="related-title">
-          <h2 id="related-title">Related reading &amp; systems</h2>
-          <p>See <a href="read-freely-write-carefully.html">Read freely, write carefully</a> and <strong>agent-guardrails</strong>, which puts reversible <code>draft</code> mode, queued full-argument inspections, and deterministic code gates ahead of rubber-stamped approval dialogs. Explore all <a href="../projects.html#core-systems">open-source reference systems</a>.</p>
+          <h2 id="related-title">Try it yourself</h2>
+          <p>My free tool <strong>agent-guardrails</strong> puts this into practice. It can turn an action into a draft, show a person exactly what will be sent, and keep routine plumbing in plain code. See also <a href="read-freely-write-carefully.html">Read freely, write carefully</a>, or browse <a href="../projects.html#core-systems">all my free tools</a>.</p>
           <p class="repo-link"><a href="https://github.com/dsugurtuna/agent-guardrails">agent-guardrails on GitHub</a></p>
         </section>
 
@@ -174,8 +174,9 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <p class="disclaimer">Personal portfolio and open-source reference work. Views are my own.</p>
+      <p class="disclaimer">My personal notebook. Views are my own.</p>
       <ul class="footer-links">
+        <li><a href="https://ugurtuna.com/">About me</a></li>
         <li><a href="https://www.linkedin.com/in/ugurtuna">LinkedIn</a></li>
         <li><a href="https://github.com/dsugurtuna">GitHub</a></li>
         <li><a href="https://github.com/dsugurtuna/dsugurtuna.github.io">Source for this site</a></li>
