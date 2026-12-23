@@ -19,13 +19,15 @@ Plain HTML and one stylesheet. No build step, no client-side JavaScript framewor
 │   ├── cheap-models-are-expensive.html
 │   ├── a-partner-not-a-button.html
 │   ├── write-your-own-prompts.html
-│   └── ai-is-not-a-coding-tool.html
+│   ├── ai-is-not-a-coding-tool.html
+│   └── too-good-to-be-true.html
 ├── 404.html                    Served by GitHub Pages for missing paths (noindex)
 ├── robots.txt                  Crawl directives and sitemap location
 ├── sitemap.xml                 Indexable page and essay URLs
 ├── assets/
 │   ├── site.css                Single stylesheet (light and dark mode, WCAG AA+ contrast)
-│   └── og.png                  Open Graph preview image, 1200 × 630
+│   ├── og.png                  Open Graph preview image, 1200 × 630
+│   └── first-scan-trap.png     Figure for one essay
 ├── favicon.svg                 "UT" monogram
 ├── scripts/check_links.py      Offline check that every internal link, fragment, OG URL, and sitemap entry resolves
 ├── .htmlvalidate.json          html-validate configuration
