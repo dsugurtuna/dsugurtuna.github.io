@@ -170,6 +170,10 @@
               <h3><a href="https://github.com/dsugurtuna/ai-systems-architecture">Where should your AI run?</a></h3>
               <p>Some data can’t leave the country. Some models cost far more than others. This checks a design against the rules, then compares what each option really costs.</p>
             </li>
+            <li>
+              <h3><a href="projects.html#lung-scans">Does a number from a lung scan hold up?</a></h3>
+              <p>Four small studies on public CT scans. Some ideas held and many did not. Both are written down.</p>
+            </li>
           </ul>
           <p class="more"><a href="projects.html">All my tools, and what each one can and can’t do</a></p>
         </div>
@@ -184,9 +188,11 @@
         </div>
         <div>
           <ul class="record">
+            <li><a href="https://github.com/UKGovernmentBEIS/inspect_ai/pull/7353">Inspect</a>, the UK AI Security Institute’s tool for testing AI models: scoring a saved run again could jumble its record. Now it stays in order.</li>
             <li><a href="https://github.com/google/qwix/pull/516">Google Qwix</a>: some quantized models failed on GPUs. I reported the bug, then added a slower path that works, with tests.</li>
             <li><a href="https://github.com/google-deepmind/mujoco_warp/pull/2085">MuJoCo Warp</a>: in scenes where nothing can move, an energy sensor said “not a number” instead of zero. Now it matches MuJoCo, and tests keep it that way.</li>
             <li><a href="https://github.com/google-deepmind/gbench/pull/26">gbench</a>: a multilingual test threw away some valid answers, because the same letter can be stored in two different ways. Now both sides match before they are compared.</li>
+            <li><a href="https://github.com/googleapis/mcp-toolbox/pull/4714">MCP Toolbox for Databases</a>: whole numbers from sign-in tokens came in as 5.0 and were turned away. Now they get through. Real fractions still don’t.</li>
             <li><a href="https://github.com/google/adk-recipes/pull/2919">ADK recipes</a>: a quality-checking agent counted checks that never ran as passes. Now they show up as errors.</li>
             <li><a href="https://github.com/google/mcp-security/pull/364">Google MCP Security</a>: an example script crashed on nested search results. I fixed it and ran it against the project’s tests.</li>
             <li><a href="https://github.com/google-gemini/cookbook/pull/1662">Gemini cookbook</a>: three examples pointed to videos and images that no longer loaded. I found working links and checked each one.</li>
@@ -205,7 +211,7 @@
         </div>
         <ul class="standards">
           <li>AI coding tools, mostly Claude Code, write much of my code. I decide the design and what “done” means. I review and test every change.</li>
-          <li>Everything here runs on made-up or public data. No employer code. No real patient records.</li>
+          <li>My tools run on made-up or public data. My lung studies use public research scans of real people, with no names. No employer code.</li>
           <li>Every tool says plainly which parts are tested code, which parts use made-up data, and which parts are only designs.</li>
           <li>These are my own notes, not official guidance.</li>
         </ul>
