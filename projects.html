@@ -107,6 +107,64 @@
       </div>
     </section>
 
+    <section class="section" id="lung-scans" aria-labelledby="lung-title">
+      <div class="wrap section-grid">
+        <div class="section-head">
+          <h2 id="lung-title">Numbers from lung scans</h2>
+          <p>Four studies, not tools. A scan goes in, a number comes out. Does the number hold up when you look closely?</p>
+        </div>
+        <div>
+          <p class="group-intro">These use public research scans of real people, with no names. This is research, not clinical advice.</p>
+          <ul class="repos">
+            <li>
+              <p class="repo-stage">05 · Lung or breath</p>
+              <h3 class="repo-name"><a href="https://github.com/dsugurtuna/weigh-the-lung">weigh-the-lung</a></h3>
+              <p class="repo-question">Scan the same person a year apart and the lungs can look 10% smaller. Is it the lungs, or the breath?</p>
+              <p class="repo-desc">Mostly the breath. Lung size jumps from scan to scan, and lung mass mostly stays put. One scanner family broke the rule, and there is a fix. I also tried to teach an AI model to ignore the breath. It did not work, and the page says so.</p>
+              <ul class="tags" aria-label="Tags">
+                <li>Chest CT</li>
+                <li>Public scans</li>
+                <li>Python</li>
+              </ul>
+            </li>
+            <li>
+              <p class="repo-stage">06 · Twice in one day</p>
+              <h3 class="repo-name"><a href="https://github.com/dsugurtuna/rider-airway-audit">rider-airway-audit</a></h3>
+              <p class="repo-question">Scan the same person twice on the same day. Does an AI model trace the same airways?</p>
+              <p class="repo-desc">Not when the slices get thicker. At 2.5 mm it lost about a quarter of the airway tree, and at 5 mm about three quarters. A deeper breath moved the number too. I locked my rules first, and every change to them is listed.</p>
+              <ul class="tags" aria-label="Tags">
+                <li>Chest CT</li>
+                <li>Repeat scans</li>
+                <li>Python</li>
+              </ul>
+            </li>
+            <li>
+              <p class="repo-stage">07 · The part that looks healthy</p>
+              <h3 class="repo-name"><a href="https://github.com/dsugurtuna/quiet-lung">quiet-lung</a></h3>
+              <p class="repo-question">A lung report talks about the sick part. Does the part that looks healthy say anything?</p>
+              <p class="repo-desc">A little. People whose healthy looking lung was patchy did worse, in six groups with Covid or cancer. The effect is small. It says something about groups, not about one person. The checks that failed are there too.</p>
+              <ul class="tags" aria-label="Tags">
+                <li>Chest CT</li>
+                <li>Covid and cancer</li>
+                <li>Python</li>
+              </ul>
+            </li>
+            <li>
+              <p class="repo-stage">08 · Which model is right</p>
+              <h3 class="repo-name"><a href="https://github.com/dsugurtuna/delta-read">delta-read</a></h3>
+              <p class="repo-question">Two AI models measure the same scan and disagree. How much does a person have to draw by hand to settle it?</p>
+              <p class="repo-desc">This picks the few pieces worth drawing. With 15% of the pieces drawn, the error was less than half of what random picking gave. It is a small study on nine scans.</p>
+              <ul class="tags" aria-label="Tags">
+                <li>Chest CT</li>
+                <li>Sampling</li>
+                <li>Python</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="model-tests" aria-labelledby="tests-title">
       <div class="wrap section-grid">
         <div class="section-head">
@@ -115,7 +173,7 @@
         </div>
         <ul class="repos">
           <li>
-            <p class="repo-stage">05 · Test a model for biology</p>
+            <p class="repo-stage">09 · Test a model for biology</p>
             <h3 class="repo-name"><a href="https://github.com/dsugurtuna/cellgemma-chemistry-bench">cellgemma-chemistry-bench</a></h3>
             <p class="repo-question">Google DeepMind’s CellGemma predicts how cells react to drugs. Can you trust its answers?</p>
             <p class="repo-desc">I ran it hundreds of times. Its answers change depending on how you write the same molecule, or which of two drugs you list first. Some predictions point the wrong way. Anyone can recheck the results in under a second, with plain Python.</p>
@@ -126,13 +184,24 @@
             </ul>
           </li>
           <li>
-            <p class="repo-stage">06 · Test an attack</p>
+            <p class="repo-stage">10 · Test an attack</p>
             <h3 class="repo-name"><a href="https://github.com/dsugurtuna/mcptox-wire-eval">mcptox-wire-eval</a></h3>
             <p class="repo-question">Some attacks hide orders inside the description of a tool an AI can use. Does the usual text test tell the truth about them?</p>
-            <p class="repo-desc">I ran the same set of published attacks three ways: as plain text, through the model’s own tool calls, and through a real tool server. Real tool calls matched the real server. The text test was sometimes far off, in both directions.</p>
+            <p class="repo-desc">I ran the same set of published attacks three ways: as plain text, through the model’s own tool calls, and through a real tool server. Real tool calls matched the real server. The text test was close on some models and far off on others.</p>
             <ul class="tags" aria-label="Tags">
               <li>AI security</li>
               <li>Evaluation</li>
+              <li>Python</li>
+            </ul>
+          </li>
+          <li>
+            <p class="repo-stage">11 · Audit a cell tracker</p>
+            <h3 class="repo-name"><a href="https://github.com/dsugurtuna/trackbounds">trackbounds</a></h3>
+            <p class="repo-question">Software that tracks cells makes one best guess about which cell is which. What if the guess is wrong?</p>
+            <p class="repo-desc">This gives the lowest and the highest answer that still fit what the film shows, and warns you when a result hangs on the guess. It won’t replace a tracker.</p>
+            <ul class="tags" aria-label="Tags">
+              <li>Cell tracking</li>
+              <li>Biology</li>
               <li>Python</li>
             </ul>
           </li>
@@ -149,7 +218,7 @@
           <p class="group-intro">Built from scratch on made-up data. No real patient records and no employer code.</p>
           <ul class="repos">
           <li>
-            <p class="repo-stage">07 · A sample health-data platform</p>
+            <p class="repo-stage">12 · A sample health-data platform</p>
             <h3 class="repo-name"><a href="https://github.com/dsugurtuna/clinical-cohort-ai-platform">clinical-cohort-ai-platform</a></h3>
             <p class="repo-question">What does a careful health-data platform look like, from clinical notes to safe images?</p>
             <p class="repo-desc">It reads clinical notes, checks images for personal details before they leave, tidies prescribing data, and links records safely. The cloud set-up is a design only. It has never been deployed.</p>
@@ -160,7 +229,7 @@
             </ul>
           </li>
           <li>
-            <p class="repo-stage">08 · Genetic results, checked</p>
+            <p class="repo-stage">13 · Genetic results, checked</p>
             <h3 class="repo-name"><a href="https://github.com/dsugurtuna/hla-pipeline-manager">hla-pipeline-manager</a></h3>
             <p class="repo-question">How do you release batches of genetic results without anything changing by accident?</p>
             <p class="repo-desc">It plans the batches, checks every output, and releases the results with a fingerprint for each file.</p>
@@ -171,7 +240,7 @@
             </ul>
           </li>
           <li>
-            <p class="repo-stage">09 · Research datasets, built safely</p>
+            <p class="repo-stage">14 · Research datasets, built safely</p>
             <h3 class="repo-name"><a href="https://github.com/dsugurtuna/genomic-cohort-delivery-pipeline">genomic-cohort-delivery-pipeline</a></h3>
             <p class="repo-question">How do you build a research dataset from many batches and respect everyone who said no?</p>
             <p class="repo-desc">It builds the dataset batch by batch, removes people who have withdrawn, settles conflicts between batches, and lists every file with its fingerprint.</p>
@@ -195,7 +264,7 @@
           <li>Every tool comes with tests that run on an ordinary laptop, offline.</li>
           <li>Every README says which parts are tested code, which use made-up data, which talk to a pretend model, and which are only designs.</li>
           <li>AI coding tools write much of the code. I decide the design and what “done” means, and I review and test every change.</li>
-          <li>Made-up and public data only. No real patient records, passwords or employer files.</li>
+          <li>Made-up and public data only. The lung studies use public research scans of real people, with no names. No passwords or employer files.</li>
         </ul>
       </div>
     </section>
@@ -206,7 +275,7 @@
           <h2 id="more-title">More</h2>
         </div>
         <ul class="record">
-          <li><a href="index.html#fixes">Fixes I sent to other projects</a>, all merged.</li>
+          <li><a href="index.html#fixes">Fixes merged into other projects</a>.</li>
           <li><a href="writing/">Short essays</a> on the ideas behind these tools.</li>
           <li><a href="https://github.com/dsugurtuna">Everything else on GitHub</a>.</li>
         </ul>
